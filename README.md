@@ -30,6 +30,7 @@ Each course lives in `courses/<course-name>/`. Start with its `notes.md`.
 | Course | What is here | Key idea |
 | --- | --- | --- |
 | [Claude Code in Action](courses/claude-code-in-action/notes.md) | Notes, plus a test-first trial of a `CLAUDE.md` review skill | A `CLAUDE.md` is never finished; test whether a skill adds anything before writing it |
+| [Introduction to Claude Tag](courses/introduction-to-claude-tag/notes.md) | Notes and a practice plan for Claude in Slack with GitHub | Work from a Slack thread: issue, pull request and review |
 
 ---
 
@@ -61,6 +62,7 @@ Skills are forged test-first: scenarios run without the skill before any `SKILL.
 | --- | --- |
 | `courses/claude-code-in-action/notes.md` | Course notes and what changes in daily work |
 | `courses/claude-code-in-action/claude-md-gardener/` | Scenarios, fixtures and forge log of the parked skill |
+| `courses/introduction-to-claude-tag/notes.md` | Claude Tag course notes and practice plan |
 | `docs/assets/header.svg` | README header image |
 | `CLAUDE.md` | Rules for Claude Code sessions in this repo |
 | `.gitignore` | Files that are never committed |
