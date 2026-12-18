@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+dist/
+guia-defensa-*.md
+
+# claude plugin eval writes its runs here
+**/evals/results/
