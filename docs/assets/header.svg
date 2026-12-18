@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-labelledby="t d">
+  <title id="t">Claude Academy Lab</title>
+  <desc id="d">Header: Claude Academy Lab, Notes, exercises and skill experiments from Anthropic Academy courses. Pills: Course, Notes, Practice, Retro, CLAUDE.md.</desc>
+  <style>
+    .f { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+  </style>
+  <rect width="1280" height="400" rx="28" fill="#fbfbfd"/>
+  <circle cx="1170" cy="70" r="16" fill="#4285F4"/>
+  <circle cx="1212" cy="70" r="16" fill="#EA4335"/>
+  <circle cx="1170" cy="112" r="16" fill="#FBBC04"/>
+  <circle cx="1212" cy="112" r="16" fill="#34A853"/>
+  <text x="64" y="150" class="f" font-size="92" font-weight="800" fill="#1f2328" letter-spacing="-2">Claude Academy Lab</text>
+  <text x="68" y="205" class="f" font-size="30" font-weight="500" fill="#59636e">Notes, exercises and skill experiments from Anthropic Academy courses</text>
+  <g class="f" text-anchor="middle">
+    <rect x="64" y="270" width="161" height="64" rx="32" fill="#4285F4"/>
+    <text x="144" y="313" font-size="28" font-weight="600" fill="#ffffff">Course</text>
+    <text x="263" y="313" font-size="30" fill="#8c959f">→</text>
+    <rect x="300" y="270" width="145" height="64" rx="32" fill="#EA4335"/>
+    <text x="373" y="313" font-size="28" font-weight="600" fill="#ffffff">Notes</text>
+    <text x="483" y="313" font-size="30" fill="#8c959f">→</text>
+    <rect x="521" y="270" width="192" height="64" rx="32" fill="#FBBC04"/>
+    <text x="617" y="313" font-size="28" font-weight="600" fill="#1f2328">Practice</text>
+    <text x="750" y="313" font-size="30" fill="#8c959f">→</text>
+    <rect x="788" y="270" width="145" height="64" rx="32" fill="#34A853"/>
+    <text x="861" y="313" font-size="28" font-weight="600" fill="#ffffff">Retro</text>
+    <text x="971" y="313" font-size="30" fill="#8c959f">→</text>
+    <rect x="1009" y="270" width="207" height="64" rx="32" fill="#A142F4"/>
+    <text x="1112" y="313" font-size="28" font-weight="600" fill="#ffffff">CLAUDE.md</text>
+  </g>
+</svg>
