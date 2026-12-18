@@ -1,0 +1,76 @@
+<p align="center">
+  <img src="docs/assets/header.svg" alt="Claude Academy Lab: notes, exercises and skill experiments from Anthropic Academy courses" width="100%">
+</p>
+
+<p align="center"><b>A lab for turning each Anthropic Academy course into notes, practice and better <code>CLAUDE.md</code> files.</b></p>
+
+```text
+  COURSE       NOTES       PRACTICE      RETRO      CLAUDE.md
+ +------+    +-------+    +-------+    +-------+    +--------+
+ | take | -> | ideas | -> | test  | -> | what  | -> | review |
+ | it   |    | + how |    | here  |    | stuck |    | rules  |
+ +------+    +-------+    +-------+    +-------+    +--------+
+```
+
+---
+
+## Getting started
+
+```powershell
+gh repo clone joseantoniopastorrivera-dev/claude-academy-lab
+cd claude-academy-lab
+```
+
+Each course lives in `courses/<course-name>/`. Start with its `notes.md`.
+
+---
+
+## Courses
+
+| Course | What is here | Key idea |
+| --- | --- | --- |
+| [Claude Code in Action](courses/claude-code-in-action/notes.md) | Notes, plus a test-first trial of a `CLAUDE.md` review skill | A `CLAUDE.md` is never finished; test whether a skill adds anything before writing it |
+
+---
+
+## Skill experiments
+
+Skills are forged test-first: scenarios run without the skill before any `SKILL.md` exists.
+
+| Skill | Result | Evidence |
+| --- | --- | --- |
+| `claude-md-gardener` | Parked: ten baseline runs across two rounds found every planted problem without the skill | [Forge log](courses/claude-code-in-action/claude-md-gardener/docs/forge/claude-md-gardener-log.md) |
+
+<details>
+<summary><b>How a skill is tested here</b></summary>
+
+1. Write scenarios with planted problems and a fixture to run them on.
+2. Run each scenario in fresh agents without the skill (RED) and log the answers verbatim.
+3. Write the skill only for what the baseline gets wrong; park the idea when it gets nothing wrong.
+
+</details>
+
+---
+
+## Repository layout
+
+<details>
+<summary><b>Files and folders</b></summary>
+
+| Path | Purpose |
+| --- | --- |
+| `courses/claude-code-in-action/notes.md` | Course notes and what changes in daily work |
+| `courses/claude-code-in-action/claude-md-gardener/` | Scenarios, fixtures and forge log of the parked skill |
+| `docs/assets/header.svg` | README header image |
+| `CLAUDE.md` | Rules for Claude Code sessions in this repo |
+| `.gitignore` | Files that are never committed |
+
+</details>
+
+---
+
+## Maintainer
+
+| | Name | GitHub | Role |
+| --- | --- | --- | --- |
+| <img src="https://github.com/joseantoniopastorrivera-dev.png?size=120" width="60" height="60" alt="José Antonio Pastor Rivera"> | **José Antonio Pastor Rivera** | [@joseantoniopastorrivera-dev](https://github.com/joseantoniopastorrivera-dev) | Creator |
