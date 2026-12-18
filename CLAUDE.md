@@ -4,8 +4,9 @@ Laboratorio para practicar lo que aprendo en los cursos de Claude (Anthropic Aca
 
 ## Normas de este repo
 - **Una carpeta por curso** en `courses/<curso-en-kebab-case>/`, con `notes.md` (conceptos y «qué cambia en mi forma de trabajar») y los ejercicios del curso.
-- **Las skills que nacen aquí** van en su propia carpeta de plugin en la raíz (`claude-md-gardener/`), con el mismo esquema que `claude-code-skills-private`: `skills/`, `evals/`, `docs/forge/`. Se crean con `forge-skill` y se cierran con `finalize-skill`.
-- **Flujo de cada curso:** curso → `notes.md` → práctica aquí → retro corta → `claude-md-gardener` para pasar las lecciones a los CLAUDE.md → commit.
+- **Las skills que nacen aquí** van en su propia carpeta de plugin en la raíz, con el mismo esquema que `claude-code-skills-private`: `skills/`, `evals/`, `docs/forge/`. Se crean con `forge-skill` y se cierran con `finalize-skill`.
+- **Las pruebas de una skill que se aparca** (la forja dice que no hace falta) se quedan como ejercicio dentro de la carpeta de su curso, como `courses/claude-code-in-action/claude-md-gardener/`.
+- **Flujo de cada curso:** curso → `notes.md` → práctica aquí → retro corta → pedir a Claude que revise los CLAUDE.md con esas lecciones (la forja de `claude-md-gardener` demostró que no hace falta skill para eso) → commit.
 - Skills, código y `SKILL.md` en inglés; las notas de los cursos, en español.
 
 ## Cómo trabajar conmigo
