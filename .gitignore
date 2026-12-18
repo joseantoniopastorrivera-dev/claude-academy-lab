@@ -10,3 +10,6 @@ guia-defensa-*.md
 
 # tasklist practice app data
 tasks.json
+
+# local secrets: the real API key lives only here
+.env
