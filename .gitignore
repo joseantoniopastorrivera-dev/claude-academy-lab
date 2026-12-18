@@ -7,3 +7,6 @@ guia-defensa-*.md
 
 # claude plugin eval writes its runs here
 **/evals/results/
+
+# tasklist practice app data
+tasks.json
