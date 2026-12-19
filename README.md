@@ -31,7 +31,7 @@ Each course lives in `courses/<course-name>/`. Start with its `notes.md`.
 | --- | --- | --- |
 | [Claude Code in Action](courses/claude-code-in-action/notes.md) | Notes, plus a test-first trial of a `CLAUDE.md` review skill | A `CLAUDE.md` is never finished; test whether a skill adds anything before writing it |
 | [Introduction to Claude Tag](courses/introduction-to-claude-tag/notes.md) | Notes, a practice plan and the `tasklist` practice app | Work from a Slack thread: issue, pull request and review |
-| [Claude Platform 101](courses/claude-platform-101/notes.md) | Notes, a practice plan and a Python SDK skeleton with a smoke test | Practice the API one module at a time; CI runs without spending credits |
+| [Claude Platform 101](courses/claude-platform-101/notes.md) | Notes, a practice plan and a Python SDK skeleton with a smoke test | Practice the API one module at a time; tests make no API calls, so they spend no credits |
 
 ---
 
