@@ -9,7 +9,7 @@ Curso: Anthropic Academy (enlace pendiente de añadir). Práctica planificada en
 ## Qué cambia en mi forma de trabajar
 
 - [ ] Pasar markdownlint en local, con la config del repo, antes de abrir un PR que añade CI: así se ve antes de subir qué archivos lo pondrían en rojo.
-- [ ] Antes de crear una rama, comprobar que el nombre está libre (`git branch --list <nombre>`) y encadenar todo el bloque con `&&` o `set -e`.
+- [ ] Encadenar con `&&` la creación de la rama y lo que depende de ella: si `git switch -c` falla, el resto no debe ejecutarse.
 - [ ] No lanzar varios comandos de git a la vez en el mismo repo.
 
 ## Retro
@@ -35,4 +35,4 @@ Cuatro PR fusionados: [#6](https://github.com/joseantoniopastorrivera-dev/claude
 #### Pendiente
 
 - La lista de módulos del curso y su enlace.
-- Revisar los CLAUDE.md con estas lecciones, como pide el flujo del repo: el candidato es la regla de comprobar el nombre de la rama antes de crearla.
+- Revisar los CLAUDE.md con estas lecciones, como pide el flujo del repo: la regla de encadenar con `&&` la creación de la rama se añadió a los CLAUDE.md el 2026-12-21 (queda por actualizar en 23 repos más).
