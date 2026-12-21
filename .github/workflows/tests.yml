@@ -18,6 +18,7 @@ jobs:
 
   notify:
     needs: pytest
+    permissions: {}
     if: always() && (github.event_name == 'push' || needs.pytest.result == 'failure')
     runs-on: ubuntu-latest
     steps:
@@ -32,4 +33,4 @@ jobs:
         run: |
           text="Tests ${RESULT} on ${WHERE} (${BRANCH}) by ${ACTOR}: <${RUN_URL}|view run>"
           jq -n --arg text "$text" '{text: $text}' |
-            curl --fail --silent --show-error -H 'Content-Type: application/json' --data @- "$SLACK_WEBHOOK_URL"
+            curl --fail-with-body --silent --show-error --max-time 10 -H 'Content-Type: application/json' --data @- "$SLACK_WEBHOOK_URL"
