@@ -8,8 +8,10 @@ Run the commands from this folder. Tasks are saved to `tasks.json` in the curren
 
 ```bash
 python tasklist.py add "Write notes"
+python tasklist.py add "Submit the report" --due 2026-12-31
 python tasklist.py list
 python tasklist.py list --pending
+python tasklist.py list --overdue
 python tasklist.py done 1
 python tasklist.py remove 1
 ```
