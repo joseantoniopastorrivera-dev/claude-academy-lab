@@ -4,7 +4,16 @@ Curso: Anthropic Academy (enlace pendiente de añadir). Práctica planificada en
 
 ## Conceptos clave
 
-<!-- Se rellena al hacer cada módulo. -->
+Temario: 4 módulos y 13 lecciones, todos hechos.
+
+| Módulo | Lecciones | Qué se aprende |
+| --- | --- | --- |
+| 01 Primera llamada a la API | 1-3 | Enviar una petición, leer la respuesta y elegir el modelo |
+| 02 Construir un agente | 4-6 | Dar herramientas a Claude, ejecutarlo en bucle hasta acabar y controlar cuánto piensa |
+| 03 Ampliar tu agente | 7-10 | Buscar en la web, seguir tus procedimientos, usar otras apps y manejar tareas largas |
+| 04 Agente gestionado | 11-13 | Ejecutar un agente en los servidores de Anthropic con Claude Managed Agents (beta) y pedir a Claude Code que escriba tus llamadas a la API |
+
+<!-- Detalle de cada módulo: se rellena al hacer su ejercicio. -->
 
 ## Qué cambia en mi forma de trabajar
 

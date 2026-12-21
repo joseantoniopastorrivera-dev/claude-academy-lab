@@ -1,6 +1,6 @@
 # Plan de prácticas: Claude Platform 101
 
-Estado: fase 1 completada el 2026-12-21; falta fijar el temario de la fase 0. Las fases 2 a 4 no se ejecutan hasta que se reinicien los créditos de la API.
+Estado: fase 1 completada el 2026-12-21; la fase 0 queda cerrada con el temario fijado el 2026-12-21. Las fases 2 a 4 no se ejecutan hasta que se reinicien los créditos de la API.
 
 ## Objetivo
 
@@ -14,7 +14,7 @@ Practicar lo aprendido en el curso dentro de este repo, con un ejercicio por mó
 | Lenguaje | Python con el SDK `anthropic` |
 | Modelo de CI | Los workflows de `github-workflow-lab` (`tests.yml` y `markdown-lint.yml`) |
 | Flujo | Una rama por cambio, commits pequeños, PR y merge con `--merge` |
-| Temario | Pendiente: lista de módulos del curso que ya he hecho |
+| Temario | Fijado: 4 módulos y 13 lecciones, todos hechos (ver `notes.md`) |
 
 ## Fases
 
@@ -36,17 +36,16 @@ El PR 3 va después del 2: pytest sin ningún test falla en CI.
 
 ### Fase 2. Ejercicios (cuando haya créditos)
 
-Una carpeta por módulo, creada solo cuando se hace ese módulo. Temas provisionales, a ajustar al temario:
+Una carpeta por módulo, creada solo cuando se hace ese módulo. Un ejercicio por módulo del temario:
 
-| Tema | Ejercicio |
-| --- | --- |
-| Primera llamada a la Messages API | Mostrar texto y uso de tokens |
-| System prompt y parámetros | Mismo prompt con distinta `temperature` y `max_tokens` |
-| Conversación multi-turno | Chat de consola con historial |
-| Streaming | Mostrar la respuesta a medida que llega |
-| Salida estructurada | Extraer datos a JSON y validarlos |
-| Tool use | Una herramienta simple en bucle |
-| Prompt caching y conteo de tokens | Comparar coste con y sin caché |
+| Módulo | Lecciones | Ejercicio |
+| --- | --- | --- |
+| 01 Primera llamada a la API | 1-3 | Una llamada con dos modelos que muestre texto, tokens y motivo de parada |
+| 02 Construir un agente | 4-6 | Un bucle con una herramienta simple (calculadora) que termina al acabar la tarea |
+| 03 Ampliar tu agente | 7-10 | A definir con la documentación de la API cuando toque: el título no dice qué lección cubre qué |
+| 04 Agente gestionado | 11-13 | Crear un agente con Claude Managed Agents (beta) |
+
+Orden: primero 01 y 02. Los módulos 03 y 04 se ejecutan en los servidores de Anthropic y son los más caros, así que se hacen cuando se vea el coste. Falta comprobar en la documentación qué exige el módulo 04 (beta).
 
 Cada ejercicio lleva README, código y un test con la API simulada.
 
