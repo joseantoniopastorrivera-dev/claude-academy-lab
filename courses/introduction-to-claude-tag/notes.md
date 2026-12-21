@@ -4,22 +4,23 @@ Curso: <https://academy.claude.com/courses/introduction-to-claude-tag> <!-- aña
 
 ## Conceptos clave
 
-<!-- Rellenar según avance el curso. -->
+- **Claude Tag necesita una organización de Claude en plan Team o Enterprise.** Con una cuenta personal (Pro), la app se instala en Slack y se puede añadir al canal, pero al mencionarla pide conectar el workspace a una organización para la facturación, y `claude.ai` responde que Claude Tag se configura desde una organización Team o Enterprise.
+- **Instalación:** `/install-slack-app` desde Claude Code (en el ordenador, da igual la carpeta) abre la ficha de la app en Slack; después hay que añadir Claude a cada canal (*Agents and apps → Add* o `/invite @Claude`).
 
 ## Plan de práctica
 
-Cada fase se marca al terminarla. Las fases 2 a 4 se hacen sobre todo desde Slack, que es la práctica del curso.
+Plan adaptado el 2026-12-21: sin plan Team, Claude Tag no responde en Slack. Los ejercicios se mantienen, pero el trabajo se pide a Claude Code en la nube (claude.ai/code o la app), que es el mismo flujo que un hilo de Slack: describir la tarea y recibir el PR. Slack se queda para los avisos de la CI.
 
-- [ ] **Fase 0, preparación:** comprobar que Claude Tag está instalado en el workspace de Slack y crear un canal dedicado (p. ej. `#claude-practica`). Revisar `github-workflow-lab` como referencia de workflows.
-- [ ] **Fase 1, base del ejercicio:** una app mínima en `courses/introduction-to-claude-tag/` con algo testeable (una CLI pequeña con 3 o 4 funciones) y sus tests.
-- [ ] **Fase 2, conectar Claude Tag:** dar acceso al repo desde Slack (`/install-slack-app` si hace falta) y comprobar con una pregunta en el canal que Claude lee el repo.
-- [ ] **Fase 3, ejercicios del curso:**
-  - [ ] Issue → PR desde Slack: abrir un issue y pedir a Claude en un hilo que lo implemente y abra el PR.
-  - [ ] Revisión de PR desde Slack, con un bug metido a propósito.
-  - [ ] Iterar sobre el mismo PR dentro del hilo («cambia esto», «añade un test»).
-  - [ ] Contexto del canal: qué recuerda y qué no entre hilos distintos.
-- [ ] **Fase 4, GitHub Actions:** CI con los tests de la fase 1 en cada PR, aviso a Slack cuando falle o se haga merge, y pedir a Claude desde Slack que arregle un CI en rojo.
-- [ ] **Fase 5, cierre:** retro y revisión de los CLAUDE.md con lo aprendido.
+- [x] **Fase 0, preparación:** app de Claude instalada en el workspace de Slack, canal `#claude-practica` creado con tema y descripción, y Claude añadido al canal. Sin plan Team no se puede activar.
+- [x] **Fase 1, base del ejercicio:** app `tasklist/` (CLI de tareas con cuatro funciones puras) y sus tests con pytest.
+- [ ] **Fase 2, conectar Claude Code al repo:** abrir una sesión de Claude Code en la nube con `claude-academy-lab` y comprobar que explica `tasklist/tasklist.py`.
+- [ ] **Fase 3, ejercicios del curso (desde Claude Code en la nube):**
+  - [ ] Issue → PR: abrir un issue (el id que se reutiliza al borrar la última tarea) y pedir a Claude que lo implemente con su test y abra el PR.
+  - [ ] Revisión de PR, con un bug metido a propósito.
+  - [ ] Iterar sobre el mismo PR en la misma sesión («cambia esto», «añade un test»).
+  - [ ] Contexto: qué recuerda y qué no entre sesiones distintas.
+- [ ] **Fase 4, GitHub Actions:** CI con los tests de la fase 1 en cada PR, aviso a `#claude-practica` con un *incoming webhook* de Slack cuando falle o se haga merge, y pedir a Claude que arregle un CI en rojo.
+- [ ] **Fase 5, cierre:** retro, qué partes del curso quedaron solo en teoría y revisión de los CLAUDE.md con lo aprendido.
 
 ## Qué cambia en mi forma de trabajar
 
