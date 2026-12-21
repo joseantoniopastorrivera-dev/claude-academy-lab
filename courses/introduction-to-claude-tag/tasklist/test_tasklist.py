@@ -2,7 +2,17 @@ import json
 
 import pytest
 
-from tasklist import add_task, complete_task, list_tasks, load_tasks, main, remove_task
+from datetime import date
+
+from tasklist import (
+    add_task,
+    complete_task,
+    list_tasks,
+    load_tasks,
+    main,
+    overdue_tasks,
+    remove_task,
+)
 
 
 @pytest.fixture
@@ -13,8 +23,8 @@ def tasks():
 
 def test_add_task_assigns_next_id_and_starts_pending(tasks):
     assert tasks == [
-        {"id": 1, "title": "Write notes", "done": False},
-        {"id": 2, "title": "Open a pull request", "done": False},
+        {"id": 1, "title": "Write notes", "done": False, "due": None},
+        {"id": 2, "title": "Open a pull request", "done": False, "due": None},
     ]
 
 
@@ -74,3 +84,29 @@ def test_load_tasks_reads_old_list_format(tmp_path):
     path = tmp_path / "tasks.json"
     path.write_text(json.dumps([{"id": 4, "title": "Old", "done": False}]))
     assert load_tasks(path) == ([{"id": 4, "title": "Old", "done": False}], 4)
+
+
+def test_add_task_stores_due_date():
+    assert add_task([], "Submit", due="2026-12-31")[0]["due"] == "2026-12-31"
+
+
+def test_add_task_rejects_invalid_due_date():
+    with pytest.raises(ValueError):
+        add_task([], "Submit", due="31/12/2026")
+
+
+def test_overdue_tasks_returns_pending_tasks_past_their_deadline():
+    tasks = add_task([], "Late", due="2026-12-01")
+    tasks = add_task(tasks, "Later", due="2027-01-15")
+    tasks = add_task(tasks, "No deadline")
+    assert [t["title"] for t in overdue_tasks(tasks, date(2026, 12, 21))] == ["Late"]
+
+
+def test_overdue_tasks_skips_done_tasks():
+    tasks = complete_task(add_task([], "Late", due="2026-12-01"), 1)
+    assert overdue_tasks(tasks, date(2026, 12, 21)) == []
+
+
+def test_overdue_tasks_skips_tasks_due_today():
+    tasks = add_task([], "Due today", due="2026-12-21")
+    assert overdue_tasks(tasks, date(2026, 12, 21)) == []
