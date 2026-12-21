@@ -3,6 +3,7 @@
 Laboratorio para practicar lo que aprendo en los cursos de Claude (Anthropic Academy) y en mi día a día con Claude Code. Repo personal, no es de ninguna asignatura.
 
 ## Normas de este repo
+
 - **Una carpeta por curso** en `courses/<curso-en-kebab-case>/`, con `notes.md` (conceptos y «qué cambia en mi forma de trabajar») y los ejercicios del curso.
 - **Las skills que nacen aquí** van en su propia carpeta de plugin en la raíz, con el mismo esquema que `claude-code-skills-private`: `skills/`, `evals/`, `docs/forge/`. Se crean con `forge-skill` y se cierran con `finalize-skill`.
 - **Las pruebas de una skill que se aparca** (la forja dice que no hace falta) se quedan como ejercicio dentro de la carpeta de su curso, como `courses/claude-code-in-action/claude-md-gardener/`.
@@ -10,7 +11,9 @@ Laboratorio para practicar lo que aprendo en los cursos de Claude (Anthropic Aca
 - Skills, código y `SKILL.md` en inglés; las notas de los cursos, en español.
 
 ## Cómo trabajar conmigo
+
 Reglas comunes a todos mis repos (copia de mi `C:\dev\CLAUDE.md`, para que también las lean las sesiones en la nube). Soy estudiante de DAM en el IES Isidra de Guzmán.
+
 - En prácticas evaluables, resuélvelas completas (sin modo de pistas). Al terminar, crea junto a la entrega (en `docs/` si existe) un `guia-defensa-<practica>.md` para defenderla en clase, al estilo de la guía de DataStock. Las guías de defensa no se suben nunca a GitHub: cada repo tiene `guia-defensa-*.md` en su `.gitignore` (añádelo si falta).
 - Estructura de la guía de defensa: cómo usarla; cómo arrancar, ejecutar y ensayar sin estropear la entrega; qué pide el enunciado y dónde se cumple cada requisito; visión general (capas, flujo, decisiones de diseño a justificar); y por cada requisito: qué pide, dónde está, explicación línea a línea, cómo demostrarlo, errores típicos, preguntas de la profesora con su respuesta y 🔧 modificaciones en directo (el cambio que podrían pedir, con el código exacto y dónde va). Al final: casos prácticos «¿qué pasaría si…?», «corrige este error» (síntoma → causa → arreglo) y chuleta con plan de ensayo.
 - Si la tarea es grande, antes de tocar nada dime cómo lo harías (plan por pasos) y espera a que lo apruebe o lo corrija.
@@ -27,7 +30,6 @@ Reglas comunes a todos mis repos (copia de mi `C:\dev\CLAUDE.md`, para que tambi
 - No subas binarios generados (`target/`, `*.class`, `__pycache__/`, `*.pyc`, `bin/`, `obj/`, `Library/` de Unity).
 - Nunca leas, muestres ni subas ficheros `.env`, tokens ni credenciales.
 - PDFs, .docx, .odt y .pptx son apuntes o enunciados: léelos solo si hacen falta para la tarea.
-
 
 ## Karpathy guidelines
 
