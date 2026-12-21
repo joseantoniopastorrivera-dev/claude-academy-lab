@@ -33,7 +33,7 @@ def overdue_tasks(tasks, today):
     return [
         task
         for task in tasks
-        if not task["done"] and task.get("due") and date.fromisoformat(task["due"]) <= today
+        if not task["done"] and task.get("due") and date.fromisoformat(task["due"]) < today
     ]
 
 

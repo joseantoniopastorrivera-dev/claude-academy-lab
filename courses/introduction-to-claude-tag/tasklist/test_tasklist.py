@@ -105,3 +105,8 @@ def test_overdue_tasks_returns_pending_tasks_past_their_deadline():
 def test_overdue_tasks_skips_done_tasks():
     tasks = complete_task(add_task([], "Late", due="2026-12-01"), 1)
     assert overdue_tasks(tasks, date(2026, 12, 21)) == []
+
+
+def test_overdue_tasks_skips_tasks_due_today():
+    tasks = add_task([], "Due today", due="2026-12-21")
+    assert overdue_tasks(tasks, date(2026, 12, 21)) == []
