@@ -7,12 +7,15 @@ from pathlib import Path
 TASKS_FILE = Path("tasks.json")
 
 
-def add_task(tasks, title):
-    """Return a new list with a pending task called title at the end."""
+def add_task(tasks, title, last_id=0):
+    """Return a new list with a pending task called title at the end.
+
+    last_id is the highest id ever given, so ids of removed tasks are not reused.
+    """
     title = title.strip()
     if not title:
         raise ValueError("Task title cannot be empty")
-    next_id = max((task["id"] for task in tasks), default=0) + 1
+    next_id = max([last_id] + [task["id"] for task in tasks]) + 1
     return tasks + [{"id": next_id, "title": title, "done": False}]
 
 
@@ -41,11 +44,16 @@ def _find(tasks, task_id):
 
 
 def load_tasks(path=TASKS_FILE):
-    return json.loads(path.read_text()) if path.exists() else []
+    """Return the saved tasks and the highest id ever given."""
+    data = json.loads(path.read_text()) if path.exists() else []
+    if isinstance(data, list):  # format written before last_id was saved
+        return data, max((task["id"] for task in data), default=0)
+    return data["tasks"], data["last_id"]
 
 
-def save_tasks(tasks, path=TASKS_FILE):
-    path.write_text(json.dumps(tasks, indent=2))
+def save_tasks(tasks, last_id, path=TASKS_FILE):
+    last_id = max([last_id] + [task["id"] for task in tasks])
+    path.write_text(json.dumps({"last_id": last_id, "tasks": tasks}, indent=2))
 
 
 def main(argv=None):
@@ -57,10 +65,10 @@ def main(argv=None):
     commands.add_parser("remove").add_argument("id", type=int)
     args = parser.parse_args(argv)
 
-    tasks = load_tasks()
+    tasks, last_id = load_tasks()
     try:
         if args.command == "add":
-            tasks = add_task(tasks, args.title)
+            tasks = add_task(tasks, args.title, last_id)
         elif args.command == "done":
             tasks = complete_task(tasks, args.id)
         elif args.command == "remove":
@@ -72,7 +80,7 @@ def main(argv=None):
             return 0
     except (ValueError, KeyError) as error:
         parser.exit(1, f"error: {error.args[0]}\n")
-    save_tasks(tasks)
+    save_tasks(tasks, last_id)
     return 0
 
 

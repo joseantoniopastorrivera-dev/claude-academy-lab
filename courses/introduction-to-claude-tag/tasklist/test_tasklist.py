@@ -1,6 +1,8 @@
+import json
+
 import pytest
 
-from tasklist import add_task, complete_task, list_tasks, remove_task
+from tasklist import add_task, complete_task, list_tasks, load_tasks, main, remove_task
 
 
 @pytest.fixture
@@ -58,3 +60,17 @@ def test_remove_task_drops_that_task(tasks):
 def test_remove_task_rejects_unknown_id(tasks):
     with pytest.raises(KeyError):
         remove_task(tasks, 99)
+
+
+def test_add_after_removing_last_task_does_not_reuse_its_id(tmp_path, monkeypatch, capsys):
+    monkeypatch.chdir(tmp_path)
+    for argv in (["add", "First"], ["add", "Second"], ["remove", "2"], ["add", "Third"]):
+        main(argv)
+    main(["list"])
+    assert capsys.readouterr().out == "[ ] 1: First\n[ ] 3: Third\n"
+
+
+def test_load_tasks_reads_old_list_format(tmp_path):
+    path = tmp_path / "tasks.json"
+    path.write_text(json.dumps([{"id": 4, "title": "Old", "done": False}]))
+    assert load_tasks(path) == ([{"id": 4, "title": "Old", "done": False}], 4)
