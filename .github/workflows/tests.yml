@@ -15,3 +15,21 @@ jobs:
           python-version: "3.13"
       - run: pip install -r courses/claude-platform-101/requirements.txt
       - run: python -m pytest -q
+
+  notify:
+    needs: pytest
+    if: always() && (github.event_name == 'push' || needs.pytest.result == 'failure')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Post the result to #claude-practica
+        env:
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+          RESULT: ${{ needs.pytest.result }}
+          WHERE: ${{ github.event_name == 'push' && 'main' || format('PR #{0}', github.event.pull_request.number) }}
+          BRANCH: ${{ github.head_ref || github.ref_name }}
+          ACTOR: ${{ github.actor }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          text="Tests ${RESULT} on ${WHERE} (${BRANCH}) by ${ACTOR}: <${RUN_URL}|view run>"
+          jq -n --arg text "$text" '{text: $text}' |
+            curl --fail --silent --show-error -H 'Content-Type: application/json' --data @- "$SLACK_WEBHOOK_URL"
