@@ -73,6 +73,7 @@ Skills are forged test-first: scenarios run without the skill before any `SKILL.
 | `docs/assets/header.svg` | README header image |
 | `CLAUDE.md` | Rules for Claude Code sessions in this repo |
 | `.gitignore` | Files that are never committed |
+| `LICENSE` | MIT licence |
 
 </details>
 
@@ -83,3 +84,9 @@ Skills are forged test-first: scenarios run without the skill before any `SKILL.
 | | Name | GitHub | Role |
 | --- | --- | --- | --- |
 | <img src="https://github.com/joseantoniopastorrivera-dev.png?size=120" width="60" height="60" alt="José Antonio Pastor Rivera"> | **José Antonio Pastor Rivera** | [@joseantoniopastorrivera-dev](https://github.com/joseantoniopastorrivera-dev) | Creator |
+
+---
+
+## License
+
+MIT. See [LICENSE](LICENSE).
