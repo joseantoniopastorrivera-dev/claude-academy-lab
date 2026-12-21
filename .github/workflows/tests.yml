@@ -26,7 +26,7 @@ jobs:
         env:
           SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
           RESULT: ${{ needs.pytest.result }}
-          WHERE: ${{ github.event_name == 'push' && 'main' || format('PR #{0}', github.event.pull_request.number) }}
+          WHERE: "${{ github.event_name == 'push' && 'main' || format('PR #{0}', github.event.pull_request.number) }}"
           BRANCH: ${{ github.head_ref || github.ref_name }}
           ACTOR: ${{ github.actor }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
