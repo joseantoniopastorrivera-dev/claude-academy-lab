@@ -1,6 +1,6 @@
 # Plan de prácticas: Claude Platform 101
 
-Estado: fases 0 y 1 en curso (desde 2026-12-18). Las fases 2 a 4 no se ejecutan hasta que se reinicien los créditos de la API.
+Estado: fase 1 completada el 2026-12-21; falta fijar el temario de la fase 0. Las fases 2 a 4 no se ejecutan hasta que se reinicien los créditos de la API.
 
 ## Objetivo
 
