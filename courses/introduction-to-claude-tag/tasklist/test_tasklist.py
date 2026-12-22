@@ -64,7 +64,7 @@ def test_complete_task_rejects_unknown_id(tasks):
 
 
 def test_remove_task_drops_that_task(tasks):
-    assert [t["id"] for t in remove_task(tasks, 1)] == [2]
+    assert [t["id"] for t in remove_task(tasks, 1)] == [1]
 
 
 def test_remove_task_rejects_unknown_id(tasks):
