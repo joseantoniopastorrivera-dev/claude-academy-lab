@@ -31,6 +31,10 @@ jobs:
           ACTOR: ${{ github.actor }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
+          if [ -z "$SLACK_WEBHOOK_URL" ]; then
+            echo "::warning::SLACK_WEBHOOK_URL is not set; skipping the Slack message"
+            exit 0
+          fi
           text="Tests ${RESULT} on ${WHERE} (${BRANCH}) by ${ACTOR}: <${RUN_URL}|view run>"
           jq -n --arg text "$text" '{text: $text}' |
             curl --fail-with-body --silent --show-error --max-time 10 -H 'Content-Type: application/json' --data @- "$SLACK_WEBHOOK_URL"
