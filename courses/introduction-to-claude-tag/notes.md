@@ -21,7 +21,7 @@ Plan adaptado el 2026-12-21: sin plan Team, Claude Tag no responde en Slack. Los
   - [x] Revisión de PR, con un bug metido a propósito. PR #17 (fechas límite) con `<=` en vez de `<` en `overdue_tasks`: una sesión nueva lo encontró como Required, lo comprobó ejecutándolo y pidió el test del caso límite («vence hoy»), que los tests originales no cubrían.
   - [x] Iterar sobre el mismo PR en la misma sesión («cambia esto», «añade un test»). En el PR #17: test que falla primero, `<` después, commit `fix` aparte, revisión publicada y merge, pidiendo permiso en cada paso.
   - [ ] Contexto: qué recuerda y qué no entre sesiones distintas.
-- [ ] **Fase 4, GitHub Actions:** CI con los tests de la fase 1 en cada PR, aviso a `#claude-practica` con un *incoming webhook* de Slack cuando falle o se haga merge, y pedir a Claude que arregle un CI en rojo.
+- [x] **Fase 4, GitHub Actions:** CI con los tests de la fase 1 en cada PR, aviso a `#claude-practica` con un *incoming webhook* de Slack cuando falle o se haga merge, y pedir a Claude que arregle un CI en rojo. Job `notify` en los PR #24 y #25; ejercicio final en el PR #26: assert roto a propósito, aviso del fallo en Slack, arreglo en un commit `fix` aparte y CI en verde antes del merge.
 - [ ] **Fase 5, cierre:** retro, qué partes del curso quedaron solo en teoría y revisión de los CLAUDE.md con lo aprendido.
 
 ## Qué cambia en mi forma de trabajar
@@ -31,3 +31,10 @@ Plan adaptado el 2026-12-21: sin plan Team, Claude Tag no responde en Slack. Los
 ## Retro
 
 <!-- Qué funcionó, qué me corrigió Claude, qué regla nueva sale de aquí. -->
+
+Fase 4, avisos de la CI en Slack:
+
+- **En YAML, un `#` sin comillas y con un espacio delante empieza un comentario.** El `#` del mensaje de Slack cortó la línea y rompió el workflow. PyYAML no lo detectó; `actionlint` sí. Los workflows se comprueban con `actionlint` antes del push.
+- **Hay que comprobar que el secreto existe.** `SLACK_WEBHOOK_URL` no se había guardado y `notify` falló con exit 2, porque `curl` recibió una URL vacía. `gh secret list` muestra los nombres de los secretos sin enseñar su valor.
+- **Un `notify` en verde no demuestra que el mensaje llegara.** Desde el PR #25, si falta el secreto el job avisa en el log y termina bien. La prueba es el `ok` de Slack en el log, o el mensaje en el canal.
+- **La página de Incoming Webhooks de Slack enseña la URL entera** en el ejemplo de `curl`. Una captura la filtró y hubo que rotarla. Esa página no se captura, y una URL filtrada se rota aunque se borre la captura.
