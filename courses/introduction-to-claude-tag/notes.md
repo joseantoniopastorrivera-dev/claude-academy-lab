@@ -1,6 +1,6 @@
 # Introduction to Claude Tag
 
-Curso: <https://academy.claude.com/courses/introduction-to-claude-tag> <!-- añadir fecha de fin -->
+Curso: <https://academy.claude.com/courses/introduction-to-claude-tag>. Terminado el 17 o 18 de diciembre de 2026.
 
 ## Conceptos clave
 
