@@ -30,7 +30,7 @@ Each course lives in `courses/<course-name>/`. Start with its `notes.md`.
 | Course | What is here | Key idea |
 | --- | --- | --- |
 | [Claude Code in Action](courses/claude-code-in-action/notes.md) | Notes, plus a test-first trial of a `CLAUDE.md` review skill | A `CLAUDE.md` is never finished; test whether a skill adds anything before writing it |
-| [Introduction to Claude Tag](courses/introduction-to-claude-tag/notes.md) | Notes, a practice plan and the `tasklist` practice app | Work from a Slack thread: issue, pull request and review |
+| [Introduction to Claude Tag](courses/introduction-to-claude-tag/notes.md) | Notes, a practice plan and the `tasklist` practice app | Describe the task in an issue, receive a pull request, then review it |
 | [Claude Platform 101](courses/claude-platform-101/notes.md) | Notes, a practice plan and a Python SDK skeleton with a smoke test | Practice the API one module at a time; tests make no API calls, so they spend no credits |
 
 ---
@@ -64,7 +64,7 @@ Skills are forged test-first: scenarios run without the skill before any `SKILL.
 | `courses/claude-code-in-action/notes.md` | Course notes and what changes in daily work |
 | `courses/claude-code-in-action/claude-md-gardener/` | Scenarios, fixtures and forge log of the parked skill |
 | `courses/introduction-to-claude-tag/notes.md` | Claude Tag course notes and practice plan |
-| `courses/introduction-to-claude-tag/tasklist/` | Command-line to-do app and tests for the Slack exercises |
+| `courses/introduction-to-claude-tag/tasklist/` | Command-line to-do app and tests for the course exercises |
 | `courses/claude-platform-101/notes.md` | Claude Platform 101 course notes |
 | `courses/claude-platform-101/plan.md` | Practice plan, phases and decisions |
 | `courses/claude-platform-101/requirements.txt` | Python dependencies: `anthropic`, `python-dotenv`, `pytest` |
