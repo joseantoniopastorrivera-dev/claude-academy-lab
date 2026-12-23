@@ -31,7 +31,7 @@ Each course lives in `courses/<course-name>/`. Start with its `notes.md`.
 | --- | --- | --- |
 | [Claude Code in Action](courses/claude-code-in-action/notes.md) | Notes, plus a test-first trial of a `CLAUDE.md` review skill | A `CLAUDE.md` is never finished; test whether a skill adds anything before writing it |
 | [Introduction to Claude Tag](courses/introduction-to-claude-tag/notes.md) | Notes, a practice plan and the `tasklist` practice app | Describe the task in an issue, receive a pull request, then review it |
-| [Claude Platform 101](courses/claude-platform-101/notes.md) | Notes, a practice plan and a Python SDK skeleton with a smoke test | Practice the API one module at a time; tests make no API calls, so they spend no credits |
+| [Claude Platform 101](courses/claude-platform-101/notes.md) | Notes, a practice plan and four Python SDK exercises with tests | Practice the API one module at a time; tests make no API calls, so they spend no credits |
 
 ---
 
@@ -67,6 +67,10 @@ Skills are forged test-first: scenarios run without the skill before any `SKILL.
 | `courses/introduction-to-claude-tag/tasklist/` | Command-line to-do app and tests for the course exercises |
 | `courses/claude-platform-101/notes.md` | Claude Platform 101 course notes |
 | `courses/claude-platform-101/plan.md` | Practice plan, phases and decisions |
+| `courses/claude-platform-101/01-first-api-call/` | Send one request to two models and compare their answers |
+| `courses/claude-platform-101/02-build-an-agent/` | Run a calculator tool in an agent loop |
+| `courses/claude-platform-101/03-extend-your-agent/` | Search the web with the server-side tool |
+| `courses/claude-platform-101/04-managed-agent/` | Run an agent on Anthropic's servers with Claude Managed Agents (beta) |
 | `courses/claude-platform-101/requirements.txt` | Python dependencies: `anthropic`, `python-dotenv`, `pytest` |
 | `courses/claude-platform-101/.env.example` | Environment template; copy to `.env` and add the API key |
 | `courses/claude-platform-101/test_smoke.py` | Smoke test that makes no API calls |
