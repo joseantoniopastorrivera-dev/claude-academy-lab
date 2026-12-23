@@ -22,7 +22,7 @@ jobs:
     if: always() && (github.event_name == 'push' || needs.pytest.result == 'failure')
     runs-on: ubuntu-latest
     steps:
-      - name: Post the result to #claude-practica
+      - name: "Post the result to #claude-practica"
         env:
           SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
           RESULT: ${{ needs.pytest.result }}
