@@ -11,7 +11,7 @@ Course lessons 1-3 of Claude Platform 101: send a request, read the response, ch
 | Haiku 5.5 | `claude-haiku-5-5` | from $0.10 / $0.50 |
 | Sonnet 5.5 | `claude-sonnet-5-5` | $2 / $10 |
 
-Prices come from the [models overview](https://platform.claude.com/docs/en/models/overview). Haiku is the cheapest and fastest; Sonnet trades cost for more capability. Pick the cheapest model that answers your task well.
+Prices come from the [models overview](https://platform.claude.com/docs/en/models/overview). Haiku is the cheapest and fastest; Sonnet costs more and is more capable. Pick the cheapest model that answers your task well.
 
 ## Run the test
 

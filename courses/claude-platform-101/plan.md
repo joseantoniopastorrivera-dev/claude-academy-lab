@@ -63,4 +63,4 @@ Cada ejercicio lleva README, código y un test con la API simulada.
 
 - Tests y CI con la API simulada.
 - Llamadas reales solo a mano y con modelo barato.
-- La clave vive solo en un `.env` local, nunca en el repo.
+- La clave se guarda solo en un `.env` local, nunca en el repo.
