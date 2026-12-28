@@ -34,7 +34,7 @@ Under 0.03 USD. Tokens bill at the model rate (Haiku 5.5: 0.10 USD per million i
 
 ## Have Claude Code write the API calls
 
-The quickstart gives Claude Code a ready-made path. In a Claude Code session with the `claude-api` skill installed, type:
+The quickstart has a command for this. In a Claude Code session with the `claude-api` skill installed, type:
 
 ```text
 /claude-api managed-agents-onboard
