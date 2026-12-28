@@ -5,7 +5,7 @@ Curso: <https://academy.claude.com/es/courses/claude-code-in-action> (terminado 
 ## Conceptos clave
 
 - **CLAUDE.md por niveles:** usuario (`~/.claude/CLAUDE.md`), proyecto (`CLAUDE.md`, se sube a Git) y local (`CLAUDE.local.md`, no se sube). Se cargan en todas las sesiones, así que cada línea cuesta contexto.
-- **El CLAUDE.md nunca se termina:** se refina con lo que se aprende en cada sesión. Idea del curso: la primera skill propia debería ser la que lo revisa. → lo probé con `claude-md-gardener/`: 10 de 10 ejecuciones sin skill lo hicieron bien, así que la idea queda aparcada.
+- **El CLAUDE.md nunca se termina:** se refina con lo que se aprende en cada sesión. Idea del curso: la primera skill propia debería ser la que lo revisa. Lo probé con `claude-md-gardener/`: 10 de 10 ejecuciones sin skill lo hicieron bien, así que la idea queda aparcada.
 - **`/init`** genera un primer CLAUDE.md a partir del código; **`#`** añade una regla a la memoria sobre la marcha.
 - **Contexto justo:** `@archivo` en vez de dejar que Claude explore; `/clear` entre tareas distintas y `/compact` cuando crece.
 - **Plan mode y thinking** antes de las tareas grandes; Escape para interrumpir y corregir a tiempo.
