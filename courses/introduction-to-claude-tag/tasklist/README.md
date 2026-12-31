@@ -16,6 +16,8 @@ python tasklist.py done 1
 python tasklist.py remove 1
 ```
 
+A pending task becomes overdue the day after its `--due` date, so `list --overdue` leaves out tasks due today.
+
 ## Test it
 
 ```bash
